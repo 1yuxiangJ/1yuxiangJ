@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Yuxiang Jiang — Software Engineer">
+  <defs>
+    <clipPath id="clip-hero-light">
+      <rect x="0.75" y="0.75" width="838.5" height="206.5" rx="12" />
+    </clipPath>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e8edf2" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow-blue-light" cx="12%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-violet-light" cx="92%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse-dot {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-hero-light)">
+    <rect width="840" height="208" fill="#f8fafc" />
+    <rect width="840" height="208" fill="url(#grid-light)" />
+    <rect width="840" height="208" fill="url(#glow-blue-light)" />
+    <rect width="840" height="208" fill="url(#glow-violet-light)" />
+
+    <!-- Subtle architectural motif on right -->
+    <g stroke="#d0d7de" stroke-width="1" fill="none" opacity="0.85">
+      <circle cx="756" cy="96" r="42" stroke-dasharray="3 4" />
+      <circle cx="756" cy="96" r="22" />
+      <line x1="696" y1="96" x2="816" y2="96" />
+      <line x1="756" y1="42" x2="756" y2="150" />
+    </g>
+    <circle cx="756" cy="96" r="4" fill="#0969da" opacity="0.85" />
+    <circle cx="778" cy="96" r="2.5" fill="#8250df" opacity="0.85" />
+    <circle cx="756" cy="74" r="2.5" fill="#1a7f37" opacity="0.85" />
+  </g>
+
+  <rect x="0.75" y="0.75" width="838.5" height="206.5" rx="12" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+
+  <!-- Top Status Pill -->
+  <rect x="32" y="24" width="332" height="28" rx="14" fill="#ddf4ff" stroke="#54aeff" stroke-width="1" />
+  <circle cx="48" cy="38" r="4" fill="#1a7f37" class="pulse-dot" />
+  <text x="60" y="42" fill="#0550ae" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-weight="600">Incoming Software Engineer @ ByteDance</text>
+
+  <!-- Location Chip -->
+  <rect x="684" y="24" width="124" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="746" y="42" text-anchor="middle" fill="#57606a" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">China · UTC+8</text>
+
+  <!-- Name & Handle -->
+  <text x="32" y="102" fill="#1f2328" font-size="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="-0.6">Yuxiang Jiang</text>
+  <text x="288" y="102" fill="#656d76" font-size="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">@1yuxiangJ</text>
+
+  <!-- Tagline -->
+  <text x="32" y="134" fill="#424a53" font-size="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Backend Systems  ·  OS &amp; Build Tooling  ·  AI Agent Infrastructure</text>
+
+  <!-- Hairline Divider -->
+  <line x1="32" y1="158" x2="808" y2="158" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Bottom Strip -->
+  <text x="32" y="184" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">
+    <tspan fill="#0969da" font-weight="600">Java · Go · Python</tspan>
+    <tspan fill="#57606a">  ·  Distributed Systems &amp; Infrastructure</tspan>
+  </text>
+  <text x="808" y="184" text-anchor="end" fill="#57606a" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">OpenTelemetry &amp; OSS Contributor</text>
+</svg>
