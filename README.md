@@ -7,15 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:16640613928@163.com">
-    <img src="https://img.shields.io/badge/Email-16640613928%40163.com-21262D?style=flat-square&labelColor=161B22&logo=minutemailer&logoColor=58A6FF" alt="Email" />
-  </a>
-  <a href="#open-source-contributions">
-    <img src="https://img.shields.io/badge/OpenTelemetry-OSS%20Contributor-21262D?style=flat-square&labelColor=161B22&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry Contributor" />
-  </a>
-  <a href="https://github.com/1yuxiangJ/homebrew-tap">
-    <img src="https://img.shields.io/badge/Homebrew-1yuxiangJ%2Ftap-21262D?style=flat-square&labelColor=161B22&logo=homebrew&logoColor=FBB040" alt="Homebrew Tap" />
-  </a>
+  <a href="mailto:16640613928@163.com"><img src="https://img.shields.io/badge/Email-16640613928%40163.com-21262D?style=flat-square&labelColor=161B22&logo=minutemailer&logoColor=58A6FF" alt="Email" /></a>&nbsp;
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/OpenTelemetry-OSS%20Contributor-21262D?style=flat-square&labelColor=161B22&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry Contributor" /></a>&nbsp;
+  <a href="https://github.com/1yuxiangJ/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-1yuxiangJ%2Ftap-21262D?style=flat-square&labelColor=161B22&logo=homebrew&logoColor=FBB040" alt="Homebrew Tap" /></a>
 </p>
 
 <br />
@@ -27,20 +21,7 @@ Computer Science senior and incoming Software Engineer at **ByteDance**. I focus
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/1yuxiangJ/Baton">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-baton-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-baton-light.svg" />
-      <img alt="Baton — Local build scheduler for parallel coding agents on Apple Silicon" src="./assets/card-baton-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/1yuxiangJ/Dreamer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dreamer-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dreamer-light.svg" />
-      <img alt="Dreamer — Awake-Sleep long-term memory MCP service for AI agents" src="./assets/card-dreamer-dark.svg" width="49%" />
-    </picture>
-  </a>
+  <a href="https://github.com/1yuxiangJ/Baton"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-baton-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-baton-light.svg" /><img alt="Baton — Local build scheduler for parallel coding agents on Apple Silicon" src="./assets/card-baton-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/1yuxiangJ/Dreamer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dreamer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dreamer-light.svg" /><img alt="Dreamer — Awake-Sleep long-term memory MCP service for AI agents" src="./assets/card-dreamer-dark.svg" width="49%" /></picture></a>
 </p>
 
 ---
