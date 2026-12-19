@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="134" viewBox="0 0 426 134" role="img" aria-label="open-telemetry/opentelemetry-kotlin #1836">
+  <!-- Hard Offset Shadow -->
+  <rect x="4" y="4" width="420" height="128" fill="#161616" />
+  <!-- Classic Mac Patch Card -->
+  <rect x="1" y="1" width="420" height="128" fill="#FAF8F2" stroke="#161616" stroke-width="2" />
+  <!-- Top Header Strip -->
+  <rect x="2" y="2" width="418" height="34" fill="#ECE9DF" />
+  <line x1="1" y1="36" x2="419" y2="36" stroke="#161616" stroke-width="1.6" />
+
+  <!-- Classic Pixel Patch/Document Icon -->
+  <g transform="translate(14, 10)" shape-rendering="crispEdges">
+    <rect x="0" y="0" width="12" height="16" fill="#161616" />
+    <rect x="2" y="2" width="6" height="12" fill="#FAF8F2" />
+    <rect x="8" y="4" width="2" height="10" fill="#FAF8F2" />
+    <rect x="4" y="6" width="4" height="2" fill="#161616" />
+    <rect x="4" y="10" width="4" height="2" fill="#161616" />
+  </g>
+
+  <text x="34" y="24" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <tspan fill="#66635A" font-weight="500">open-telemetry/</tspan><tspan fill="#161616" font-weight="800">opentelemetry-kotlin</tspan>
+  </text>
+
+  <!-- Crisp Inverted PR Tag -->
+  <rect x="348" y="9" width="56" height="20" fill="#161616" />
+  <text x="376.0" y="22.8" text-anchor="middle" fill="#FAF8F2" font-size="10.8" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="800">#1836</text>
+
+  <!-- Summary Lines -->
+  <text x="16" y="62" fill="#333330" font-size="12.4" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">Unified UTF-8-safe percent-decoding parser for resource</text>
+  <text x="16" y="81" fill="#333330" font-size="12.4" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">attributes and removed duplicated buggy SDK parsing.</text>
+
+  <!-- Footer -->
+  <line x1="16" y1="96" x2="404" y2="96" stroke="#C8C4B8" stroke-width="1.3" stroke-dasharray="3 3" />
+  <text x="16" y="114" fill="#161616" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="700">Kotlin</text>
+  <text x="72.0" y="114" fill="#66635A" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace">· Observability SDK</text>
+  <text x="404" y="114" text-anchor="end" fill="#0055CC" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="700">MERGED ↗</text>
+</svg>

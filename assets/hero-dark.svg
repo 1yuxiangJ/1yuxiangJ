@@ -1,73 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Yuxiang Jiang — Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="288" viewBox="0 0 864 288" role="img" aria-label="About Yuxiang Jiang — Incoming Software Engineer @ ByteDance">
   <defs>
-    <clipPath id="clip-hero-dark">
-      <rect x="0.75" y="0.75" width="838.5" height="206.5" rx="12" />
-    </clipPath>
-    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1b222c" stroke-width="1" />
-    </pattern>
-    <radialGradient id="glow-blue-dark" cx="12%" cy="10%" r="55%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glow-violet-dark" cx="92%" cy="88%" r="48%">
-      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#8957e5" stop-opacity="0" />
-    </radialGradient>
     <style>
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+      @keyframes blink-hero-dark {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
       }
-      .pulse-dot {
-        animation: pulse 2.4s ease-in-out infinite;
-      }
+      .cursor { animation: blink-hero-dark 1.4s steps(1, end) infinite; }
     </style>
   </defs>
 
-  <g clip-path="url(#clip-hero-dark)">
-    <rect width="840" height="208" fill="#0d1117" />
-    <rect width="840" height="208" fill="url(#grid-dark)" />
-    <rect width="840" height="208" fill="url(#glow-blue-dark)" />
-    <rect width="840" height="208" fill="url(#glow-violet-dark)" />
+  <!-- Hard Offset Drop Shadow -->
+  <rect x="5" y="5" width="858" height="282" fill="#05070A" />
+  <!-- Window Frame -->
+  <rect x="1" y="1" width="858" height="282" fill="#181C23" stroke="#D8D2C5" stroke-width="2" />
+  <!-- Title Bar -->
+  <rect x="1" y="1" width="856" height="28" fill="#181C23" />
+  <line x1="1" y1="29" x2="857" y2="29" stroke="#D8D2C5" stroke-width="2" />
+  <rect x="10" y="8" width="13" height="13" fill="#181C23" stroke="#D8D2C5" stroke-width="1.6" />
+  <line x1="32.0" y1="8.5" x2="341.0" y2="8.5" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="32.0" y1="11.3" x2="341.0" y2="11.3" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="32.0" y1="14.1" x2="341.0" y2="14.1" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="32.0" y1="16.9" x2="341.0" y2="16.9" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="32.0" y1="19.7" x2="341.0" y2="19.7" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="517.0" y1="8.5" x2="846.0" y2="8.5" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="517.0" y1="11.3" x2="846.0" y2="11.3" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="517.0" y1="14.1" x2="846.0" y2="14.1" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="517.0" y1="16.9" x2="846.0" y2="16.9" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <line x1="517.0" y1="19.7" x2="846.0" y2="19.7" stroke="#9AA3B2" stroke-width="1.3" opacity="0.65" />
+  <text x="429.0" y="19.5" text-anchor="middle" fill="#F3EFE6" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800">About This Engineer…</text>
 
-    <!-- Subtle architectural motif on right -->
-    <g stroke="#30363d" stroke-width="1" fill="none" opacity="0.55">
-      <circle cx="756" cy="96" r="42" stroke-dasharray="3 4" />
-      <circle cx="756" cy="96" r="22" />
-      <line x1="696" y1="96" x2="816" y2="96" />
-      <line x1="756" y1="42" x2="756" y2="150" />
+  <!-- UPPER SECTION: Happy Mac + Identity + Spec Sheet -->
+  <!-- Happy Mac Pixel Art Frame -->
+  <g transform="translate(22, 46)">
+    <rect x="2" y="2" width="118" height="110" fill="#2D3442" opacity="0.55" />
+    <rect x="0" y="0" width="118" height="110" fill="#141820" stroke="#D8D2C5" stroke-width="1.8" />
+    <!-- Classic Compact Macintosh Pixel Sprite -->
+    <g transform="translate(21, 13)" shape-rendering="crispEdges">
+      <rect x="10" y="2" width="56" height="72" fill="#D8D2C5" />
+      <rect x="14" y="6" width="48" height="64" fill="#252B36" />
+      <!-- Bezel + CRT Screen -->
+      <rect x="20" y="12" width="36" height="30" fill="#D8D2C5" />
+      <rect x="23" y="15" width="30" height="24" fill="#11281B" />
+      <!-- Happy Mac Face -->
+      <rect x="29" y="20" width="3" height="6" fill="#7EE787" />
+      <rect x="44" y="20" width="3" height="6" fill="#7EE787" />
+      <rect x="36" y="20" width="3" height="9" fill="#7EE787" />
+      <rect x="33" y="29" width="3" height="3" fill="#7EE787" />
+      <rect x="30" y="32" width="16" height="3" fill="#7EE787" />
+      <!-- Tiny blinking pixel cursor at bottom-right of CRT -->
+      <rect x="48" y="34" width="3" height="3" fill="#7EE787" class="cursor" />
+      <!-- Floppy Slot & Power LED -->
+      <rect x="40" y="53" width="16" height="3" fill="#D8D2C5" />
+      <rect x="21" y="52" width="7" height="5" fill="#E5B85B" />
+      <!-- Base Pedestal -->
+      <rect x="16" y="74" width="44" height="6" fill="#D8D2C5" />
+      <rect x="20" y="74" width="36" height="3" fill="#2D3442" />
     </g>
-    <circle cx="756" cy="96" r="4" fill="#58a6ff" opacity="0.85" />
-    <circle cx="778" cy="96" r="2.5" fill="#8957e5" opacity="0.85" />
-    <circle cx="756" cy="74" r="2.5" fill="#3fb950" opacity="0.85" />
   </g>
 
-  <rect x="0.75" y="0.75" width="838.5" height="206.5" rx="12" fill="none" stroke="#30363d" stroke-width="1.2" />
+  <!-- Center Identity & Bio -->
+  <text x="164" y="83" fill="#F3EFE6" font-size="35" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" letter-spacing="-0.8">Yuxiang Jiang</text>
+  <text x="164" y="105" fill="#8891A2" font-size="12" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="600">System Software 2026.12  ·  @1yuxiangJ</text>
+  <text x="164" y="131" fill="#C2C8D4" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">Building OS-level build schedulers, distributed backends,</text>
+  <text x="164" y="151" fill="#C2C8D4" font-size="13.2" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">and long-term memory infrastructure for AI agents.</text>
 
-  <!-- Top Status Pill -->
-  <rect x="32" y="24" width="332" height="28" rx="14" fill="#13233a" stroke="#1f6feb" stroke-width="1" />
-  <circle cx="48" cy="38" r="4" fill="#3fb950" class="pulse-dot" />
-  <text x="60" y="42" fill="#79c0ff" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-weight="600">Incoming Software Engineer @ ByteDance</text>
+  <!-- Right Spec Sheet -->
+  <line x1="600" y1="48" x2="600" y2="154" stroke="#2D3442" stroke-width="1.5" stroke-dasharray="4 4" />
+  <g font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-size="11.5">
+    <text x="618" y="68"><tspan fill="#8891A2">Role:  </tspan><tspan fill="#7EE787" font-weight="700">Incoming SWE</tspan></text>
+    <text x="618" y="92"><tspan fill="#8891A2">Org:   </tspan><tspan fill="#F3EFE6" font-weight="700">ByteDance</tspan></text>
+    <text x="618" y="116"><tspan fill="#8891A2">Lang:  </tspan><tspan fill="#F3EFE6" font-weight="700">Java · Go · Py · Rs</tspan></text>
+    <text x="618" y="140"><tspan fill="#8891A2">OSS:   </tspan><tspan fill="#F3EFE6" font-weight="700">DataFusion · OTel</tspan></text>
+  </g>
 
-  <!-- Location Chip -->
-  <rect x="684" y="24" width="124" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1" />
-  <text x="746" y="42" text-anchor="middle" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">China · UTC+8</text>
+  <!-- LOWER SECTION: Iconic About This Macintosh Focus Allocation Bars -->
+  <rect x="2" y="170" width="856" height="112" fill="#12161C" />
+  <line x1="1" y1="170" x2="857" y2="170" stroke="#D8D2C5" stroke-width="1.8" />
 
-  <!-- Name & Handle -->
-  <text x="32" y="102" fill="#f0f6fc" font-size="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="-0.6">Yuxiang Jiang</text>
-  <text x="288" y="102" fill="#8b949e" font-size="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">@1yuxiangJ</text>
+  <text x="22" y="191" fill="#8891A2" font-size="10.5" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="700" letter-spacing="0.6">ENGINEERING FOCUS ALLOCATION</text>
+  <text x="836" y="191" text-anchor="end" fill="#8891A2" font-size="10.5" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="700">TOTAL CAPACITY: 100%</text>
 
-  <!-- Tagline -->
-  <text x="32" y="134" fill="#c9d1d9" font-size="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Backend Systems  ·  OS &amp; Build Tooling  ·  AI Agent Infrastructure</text>
+  <!-- Bar 1: Distributed Systems -->
+  <text x="22" y="214" fill="#F3EFE6" font-size="11.5" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="600">Distributed Systems</text>
+  <rect x="196" y="202" width="528" height="15" fill="#0E1117" stroke="#D8D2C5" stroke-width="1.5" />
+  <rect x="198.5" y="204.5" width="452" height="10" fill="#7EE787" />
+  <text x="836" y="214" text-anchor="end" fill="#C2C8D4" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace">Java / Go</text>
 
-  <!-- Hairline Divider -->
-  <line x1="32" y1="158" x2="808" y2="158" stroke="#21262d" stroke-width="1" />
+  <!-- Bar 2: OS & Build Tooling -->
+  <text x="22" y="239" fill="#F3EFE6" font-size="11.5" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="600">OS &amp; Build Tooling</text>
+  <rect x="196" y="227" width="528" height="15" fill="#0E1117" stroke="#D8D2C5" stroke-width="1.5" />
+  <rect x="198.5" y="229.5" width="394" height="10" fill="#E5B85B" />
+  <text x="836" y="239" text-anchor="end" fill="#C2C8D4" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace">macOS / Rust</text>
 
-  <!-- Bottom Strip -->
-  <text x="32" y="184" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">
-    <tspan fill="#58a6ff" font-weight="600">Java · Go · Python</tspan>
-    <tspan fill="#8b949e">  ·  Distributed Systems &amp; Infrastructure</tspan>
-  </text>
-  <text x="808" y="184" text-anchor="end" fill="#8b949e" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">OpenTelemetry &amp; OSS Contributor</text>
+  <!-- Bar 3: AI Agent Infra -->
+  <text x="22" y="264" fill="#F3EFE6" font-size="11.5" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace" font-weight="600">AI Agent Infra</text>
+  <rect x="196" y="252" width="528" height="15" fill="#0E1117" stroke="#D8D2C5" stroke-width="1.5" />
+  <rect x="198.5" y="254.5" width="368" height="10" fill="#C4A7F7" />
+  <text x="836" y="264" text-anchor="end" fill="#C2C8D4" font-size="11" font-family="'SF Mono', Menlo, ui-monospace, SFMono-Regular, 'Courier New', monospace">Python / MCP</text>
 </svg>
