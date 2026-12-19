@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="mailto:16640613928@163.com"><img src="https://img.shields.io/badge/Email-16640613928%40163.com-21262D?style=flat-square&labelColor=161B22&logo=minutemailer&logoColor=58A6FF" alt="Email" /></a>&nbsp;
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/Apache%20DataFusion-Contributor-21262D?style=flat-square&labelColor=161B22&logo=apache&logoColor=D22128" alt="Apache DataFusion Contributor" /></a>&nbsp;
   <a href="#open-source-contributions"><img src="https://img.shields.io/badge/OpenTelemetry-OSS%20Contributor-21262D?style=flat-square&labelColor=161B22&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry Contributor" /></a>&nbsp;
   <a href="https://github.com/1yuxiangJ/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-1yuxiangJ%2Ftap-21262D?style=flat-square&labelColor=161B22&logo=homebrew&logoColor=FBB040" alt="Homebrew Tap" /></a>
 </p>
@@ -30,6 +31,7 @@ Computer Science senior and incoming Software Engineer at **ByteDance**. I focus
 
 | Repository | Pull Request | Summary |
 | :--- | :--- | :--- |
+| [`apache/datafusion`](https://github.com/apache/datafusion) | [`#28295`](https://github.com/apache/datafusion/pull/28295) | Eliminated stack overflow in `BoundedWindowAggStream::poll_next_inner` under consecutive empty batches by replacing recursion with iteration |
 | [`open-telemetry/opentelemetry-kotlin`](https://github.com/open-telemetry/opentelemetry-kotlin) | [`#1836`](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1836) | Unified UTF-8-safe resource attributes percent-decoding parser and eliminated duplicate buggy parsing across SDK modules |
 | [`open-telemetry/otel-arrow`](https://github.com/open-telemetry/otel-arrow) | [`#5079`](https://github.com/open-telemetry/otel-arrow/pull/5079) | Removed `mimalloc` debug feature overhead in Rust OTAP dataflow production builds |
 | [`vshulcz/deja-vu`](https://github.com/vshulcz/deja-vu) | [`#6502`](https://github.com/vshulcz/deja-vu/pull/6502) · [`#6503`](https://github.com/vshulcz/deja-vu/pull/6503) | Added `fish` PATH installer + Go `httptest` harness, and stdlib Python unit + real-binary E2E suite for Hermes |
