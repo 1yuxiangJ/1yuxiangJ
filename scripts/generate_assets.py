@@ -255,16 +255,15 @@ def render_finder_card(
     desc3: str,
     footer_l: str,
     accent_open: str,
-    icon_svg: str,
     slug: str,
 ) -> str:
     t = THEMES[theme]
-    w, h = 420, 232
+    w, h = 420, 216
     tb = window_titlebar(w, win_title, t, len(win_title) * 3.8 + 14)
     tag_x = 388 - tag_w
     tag_cx = tag_x + tag_w / 2
     dot_id = f"sb-dots-{slug}-{theme}"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="426" height="238" viewBox="0 0 426 238" role="img" aria-label="{esc(name)} — {esc(desc1)}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="426" height="222" viewBox="0 0 426 222" role="img" aria-label="{esc(name)} — {esc(desc1)}">
   <defs>
     <pattern id="{dot_id}" width="3" height="3" patternUnits="userSpaceOnUse">
       <rect x="0" y="0" width="1" height="1" fill="{t['dot']}" />
@@ -291,34 +290,25 @@ def render_finder_card(
   <rect x="{w - 17}" y="53" width="16" height="16" fill="{t['win_bg']}" stroke="{t['ink']}" stroke-width="1.4" />
   <polygon points="{w - 9},58 {w - 13},64 {w - 5},64" fill="{t['ink']}" />
   <!-- Scrollbar thumb -->
-  <rect x="{w - 15}" y="82" width="12" height="34" fill="{t['win_bg']}" stroke="{t['ink']}" stroke-width="1.4" />
+  <rect x="{w - 15}" y="80" width="12" height="34" fill="{t['win_bg']}" stroke="{t['ink']}" stroke-width="1.4" />
   <!-- Bottom scroll arrow box -->
   <rect x="{w - 17}" y="{h - 16}" width="16" height="16" fill="{t['win_bg']}" stroke="{t['ink']}" stroke-width="1.4" />
   <polygon points="{w - 9},{h - 5} {w - 13},{h - 11} {w - 5},{h - 11}" fill="{t['ink']}" />
 
   <!-- Content Area -->
-  <!-- Pixel App Icon -->
-  <g transform="translate(18, 68)">
-    <rect x="2" y="2" width="38" height="38" fill="{t['soft_rule']}" opacity="0.65" />
-    <rect x="0" y="0" width="38" height="38" fill="{t['inset_bg']}" stroke="{t['ink']}" stroke-width="1.6" />
-    <g transform="translate(7, 7)" shape-rendering="crispEdges">
-      {icon_svg}
-    </g>
-  </g>
-
-  <text x="68" y="94" fill="{t['text_primary']}" font-size="22" font-family="{SANS}" font-weight="800" letter-spacing="-0.4">{esc(name)}</text>
-  <rect x="{tag_x}" y="75" width="{tag_w}" height="23" fill="{tag_bg}" stroke="{t['ink']}" stroke-width="1.5" />
-  <text x="{tag_cx:.1f}" y="90.5" text-anchor="middle" fill="{tag_fg}" font-size="10.8" font-family="{MONO}" font-weight="700">{esc(tag)}</text>
+  <text x="18" y="88" fill="{t['text_primary']}" font-size="22" font-family="{SANS}" font-weight="800" letter-spacing="-0.4">{esc(name)}</text>
+  <rect x="{tag_x}" y="69" width="{tag_w}" height="23" fill="{tag_bg}" stroke="{t['ink']}" stroke-width="1.5" />
+  <text x="{tag_cx:.1f}" y="84.5" text-anchor="middle" fill="{tag_fg}" font-size="10.8" font-family="{MONO}" font-weight="700">{esc(tag)}</text>
 
   <!-- 3-Line Description -->
-  <text x="18" y="130" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc1)}</text>
-  <text x="18" y="149" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc2)}</text>
-  <text x="18" y="168" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc3)}</text>
+  <text x="18" y="116" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc1)}</text>
+  <text x="18" y="135" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc2)}</text>
+  <text x="18" y="154" fill="{t['text_secondary']}" font-size="12.6" font-family="{SANS}">{esc(desc3)}</text>
 
   <!-- Footer -->
-  <line x1="18" y1="188" x2="388" y2="188" stroke="{t['soft_rule']}" stroke-width="1.4" stroke-dasharray="3 3" />
-  <text x="18" y="212" fill="{t['text_muted']}" font-size="11" font-family="{MONO}">{esc(footer_l)}</text>
-  <text x="388" y="212" text-anchor="end" fill="{accent_open}" font-size="11.5" font-family="{MONO}" font-weight="700">Open ↗</text>
+  <line x1="18" y1="172" x2="388" y2="172" stroke="{t['soft_rule']}" stroke-width="1.4" stroke-dasharray="3 3" />
+  <text x="18" y="196" fill="{t['text_muted']}" font-size="11" font-family="{MONO}">{esc(footer_l)}</text>
+  <text x="388" y="196" text-anchor="end" fill="{accent_open}" font-size="11.5" font-family="{MONO}" font-weight="700">Open ↗</text>
 </svg>
 '''
 
@@ -528,28 +518,6 @@ def main() -> None:
         f'<rect x="5" y="9" width="6" height="2.5" fill="{fill}"/>'
     )
 
-    # Pixel icons for Finder project windows (24x24 grid)
-    icon_baton = lambda ink, acc: (
-        f'<rect x="4" y="4" width="16" height="16" fill="{ink}"/>'
-        f'<rect x="6" y="6" width="12" height="12" fill="{acc}"/>'
-        f'<rect x="8" y="8" width="8" height="2" fill="{ink}"/>'
-        f'<rect x="8" y="12" width="5" height="2" fill="{ink}"/>'
-        f'<rect x="10" y="0" width="4" height="4" fill="{ink}"/>'
-        f'<rect x="10" y="20" width="4" height="4" fill="{ink}"/>'
-        f'<rect x="0" y="10" width="4" height="4" fill="{ink}"/>'
-        f'<rect x="20" y="10" width="4" height="4" fill="{ink}"/>'
-    )
-    icon_dreamer = lambda ink, c1, c2, c3: (
-        f'<rect x="9" y="2" width="6" height="6" fill="{c1}"/>'
-        f'<rect x="2" y="16" width="6" height="6" fill="{c2}"/>'
-        f'<rect x="16" y="16" width="6" height="6" fill="{c3}"/>'
-        f'<rect x="8" y="8" width="2" height="4" fill="{ink}"/>'
-        f'<rect x="6" y="12" width="2" height="4" fill="{ink}"/>'
-        f'<rect x="14" y="8" width="2" height="4" fill="{ink}"/>'
-        f'<rect x="16" y="12" width="2" height="4" fill="{ink}"/>'
-        f'<rect x="8" y="18" width="8" height="2" fill="{ink}"/>'
-    )
-
     for theme in ("light", "dark"):
         t = THEMES[theme]
         (ASSETS / f"menubar-{theme}.svg").write_text(render_menubar(theme), encoding="utf-8")
@@ -592,7 +560,6 @@ def main() -> None:
                 desc3="isolation & AIMD thermal pressure control.",
                 footer_l="kqueue · PRIO_DARWIN_BG",
                 accent_open=t["link_color"],
-                icon_svg=icon_baton(t["ink"], t["tag_baton_bg"] if theme == "light" else t["accent_amber"]),
                 slug="baton",
             ),
             encoding="utf-8",
@@ -613,7 +580,6 @@ def main() -> None:
                 desc3="asynchronous sleep consolidation & resolution.",
                 footer_l="LangGraph · PostgreSQL",
                 accent_open=t["link_color"],
-                icon_svg=icon_dreamer(t["ink"], t["accent_iris"], t["accent_blue"], t["accent_green"]),
                 slug="dreamer",
             ),
             encoding="utf-8",
