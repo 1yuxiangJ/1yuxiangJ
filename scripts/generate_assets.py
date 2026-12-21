@@ -192,7 +192,7 @@ def render_hero(theme: str) -> str:
     <text x="618" y="68"><tspan fill="{t['text_muted']}">Role:  </tspan><tspan fill="{t['link_color']}" font-weight="700">Incoming SWE</tspan></text>
     <text x="618" y="92"><tspan fill="{t['text_muted']}">Org:   </tspan><tspan fill="{t['text_primary']}" font-weight="700">ByteDance</tspan></text>
     <text x="618" y="116"><tspan fill="{t['text_muted']}">Lang:  </tspan><tspan fill="{t['text_primary']}" font-weight="700">Java · Go · Py · Rs</tspan></text>
-    <text x="618" y="140"><tspan fill="{t['text_muted']}">OSS:   </tspan><tspan fill="{t['text_primary']}" font-weight="700">DataFusion · OTel</tspan></text>
+    <text x="618" y="140"><tspan fill="{t['text_muted']}">OSS:   </tspan><tspan fill="{t['text_primary']}" font-weight="700">Apache · OTel</tspan></text>
   </g>
 
   <!-- LOWER SECTION: Iconic About This Macintosh Focus Allocation Bars -->
@@ -346,15 +346,15 @@ OSS_ITEMS = [
         "line2": "by replacing recursion with iteration on empty batches.",
     },
     {
-        "slug": "otel-kotlin",
-        "org": "open-telemetry",
-        "repo": "opentelemetry-kotlin",
-        "pr": "#1836",
+        "slug": "opendal",
+        "org": "apache",
+        "repo": "opendal",
+        "pr": "#9889",
         "pr_w": 56,
-        "lang": "Kotlin",
-        "category": "Observability SDK",
-        "line1": "Unified UTF-8-safe percent-decoding parser for resource",
-        "line2": "attributes and removed duplicated buggy SDK parsing.",
+        "lang": "Rust",
+        "category": "Storage Access",
+        "line1": "Fixed Dropbox lister dropping nested directory prefixes,",
+        "line2": "case-insensitive root stripping, and self-entry handling.",
     },
     {
         "slug": "otel-arrow",
@@ -368,15 +368,15 @@ OSS_ITEMS = [
         "line2": "OTAP dataflow production builds.",
     },
     {
-        "slug": "deja-vu",
-        "org": "vshulcz",
-        "repo": "deja-vu",
-        "pr": "#6502 · #6503",
-        "pr_w": 106,
-        "lang": "Go · Python",
-        "category": "Tooling & E2E",
-        "line1": "Added fish PATH installer with Go httptest harness,",
-        "line2": "plus stdlib Python unit & real-binary E2E suite.",
+        "slug": "otel-kotlin",
+        "org": "open-telemetry",
+        "repo": "opentelemetry-kotlin",
+        "pr": "#1836",
+        "pr_w": 56,
+        "lang": "Kotlin",
+        "category": "Observability SDK",
+        "line1": "Unified UTF-8-safe percent-decoding parser for resource",
+        "line2": "attributes and removed duplicated buggy SDK parsing.",
     },
 ]
 
